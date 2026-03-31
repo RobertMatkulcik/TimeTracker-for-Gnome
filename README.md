@@ -2,6 +2,8 @@
 
 A simple and elegant GNOME Shell extension to track your work time directly from the top panel.
 
+🌍 **Available on the [GNOME Extensions Store](https://extensions.gnome.org/extension/9639/timetracker-for-gnome/)**
+
 ## Features
 
 - **Top Panel Integration**: View your active session time directly in the GNOME top panel.
