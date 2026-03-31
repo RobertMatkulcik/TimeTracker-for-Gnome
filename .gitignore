@@ -1,5 +1,19 @@
-*.zip
+# General
+.DS_Store
 *~
+*.swp
+
+# Builds / Archives
+*.zip
+*.tar.gz
+
+# IDEs
 .idea/
 .vscode/
 
+# Node
+node_modules/
+package-lock.json
+
+# GNOME Extensions specific
+schemas/gschemas.compiled
