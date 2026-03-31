@@ -1,0 +1,11 @@
+{
+  "uuid": "timetracker@matkulcik.sk",
+  "name": "TimeTracker for Gnome",
+  "description": "Track your work time directly from the top panel.",
+  "shell-version": [
+    "45",
+    "46",
+    "47"
+  ],
+  "url": ""
+}

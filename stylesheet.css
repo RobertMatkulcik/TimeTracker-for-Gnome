@@ -1,0 +1,93 @@
+.time-tracker-button-start {
+    color: #ffffff;
+    background-color: #28a745;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+.time-tracker-button-start:hover {
+    background-color: #218838;
+}
+
+.time-tracker-button-pause {
+    color: #ffffff;
+    background-color: #ffc107;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+.time-tracker-button-pause:hover {
+    background-color: #e0a800;
+}
+
+.time-tracker-button-stop {
+    color: #ffffff;
+    background-color: #dc3545;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+.time-tracker-button-stop:hover {
+    background-color: #c82333;
+}
+
+.time-tracker-history-scroll {
+    max-height: 250px;
+}
+
+.time-tracker-history-row {
+    padding: 12px 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    spacing: 8px;
+}
+
+.time-tracker-history-row:last-child {
+    border-bottom: none;
+}
+
+.time-tracker-history-date {
+    font-size: 0.85em;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 4px;
+}
+
+.time-tracker-action-box {
+    spacing: 6px;
+}
+
+.time-tracker-action-btn {
+    padding: 6px;
+    border-radius: 4px;
+}
+
+.time-tracker-action-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.system-monospace-font {
+    font-family: monospace;
+    font-feature-settings: "tnum";
+}
+
+.time-tracker-total-today {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+
+
+.time-tracker-controls-box {
+    spacing: 8px;
+}
+
+.time-tracker-menu {
+    min-width: 300px;
+}
+
+.time-tracker-panel-label {
+    margin-left: 6px;
+}
+
+.time-tracker-icon-running {
+    color: #41ff5b;
+}
