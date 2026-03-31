@@ -1,24 +1,24 @@
 #!/bin/bash
 
-# --- KONFIGURÁCIA ---
-# Zmeň UUID podľa toho, čo máš v metadata.json
+# --- CONFIGURATION ---
+# Change the UUID according to your metadata.json
 UUID="timetracker@matkulcik.sk"
 DEST_DIR="$HOME/.local/share/gnome-shell/extensions/$UUID"
 
-echo "🚀 Nasadzujem rozšírenie: $UUID"
+echo "🚀 Deploying extension: $UUID"
 
-# 1. Vytvorenie cieľového priečinka, ak neexistuje
+# 1. Create the destination directory if it doesn't exist
 mkdir -p "$DEST_DIR"
 
-# 2. Kopírovanie súborov (vynecháme samotný skript a git ak tam je)
+# 2. Copy the required files
 cp -v extension.js metadata.json stylesheet.css "$DEST_DIR/" 2>/dev/null
-# Ak máš aj iné súbory (napr. prefs.js), pridaj ich sem
+# If you have other files (e.g. prefs.js, icons), add them here
 
-echo "✅ Súbory skopírované do $DEST_DIR"
+echo "✅ Files successfully copied to $DEST_DIR"
 
-# 3. Kontrola chýb v metadata.json (častý problém)
+# 3. Check for errors in metadata.json (common issue)
 if ! jq . "$DEST_DIR/metadata.json" >/dev/null 2>&1; then
-    echo "⚠️  Varovanie: metadata.json nevyzerá ako validný JSON!"
+    echo "⚠️  Warning: metadata.json does not seem to be valid JSON!"
 fi
 
-echo "ℹ️  Teraz sa odhlás a prihlás (Wayland) alebo stlač Alt+F2 -> r (X11) pre načítanie zmien."
+echo "ℹ️  Now log out and log back in (Wayland) or press Alt+F2 -> r (X11) to reload the GNOME Shell."
